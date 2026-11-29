@@ -47,8 +47,8 @@ add a test, rebuild, redeploy. See the header comment in that file.
 
 ## Submission checklist (Sun Nov 30, 04:47–16:47 PKT)
 
-- [x] Live site (Vercel production) — see below
+- [x] Live site (Vercel production) — https://lost-and-found-404-pjr403ci4-umarshareef0165-7088s-projects.vercel.app (verified HTTP 200, renders the full experience)
 - [ ] Broken link — any unknown URL on the live site, e.g.
-      `<live-url>/this-page-does-not-exist` (renders this 404 with HTTP 404)
+      https://lost-and-found-404-pjr403ci4-umarshareef0165-7088s-projects.vercel.app/this-page-does-not-exist (verified HTTP 404, renders the same experience)
 - [x] Public GitHub repo — https://github.com/umarshareef0165-netizen/lost-and-found-404
 - [ ] Submit on hax.baby — **needs the user's GO; not submitted by the agent**
